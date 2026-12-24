@@ -1,0 +1,12 @@
+{
+  "type": "StorageBlock",
+  "name": "Small Container",
+  "description": "A compact container for small amounts of every item. Does not expand core storage when placed next to a core.",
+  "category": "effect",
+  "requirements": ["copper/60", "lead/40"],
+  "size": 1,
+  "itemCapacity": 50,
+  "coreMerge": false,
+  "researchCostMultiplier": 0.6,
+  "research": "router"
+}

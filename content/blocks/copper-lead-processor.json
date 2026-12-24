@@ -1,0 +1,12 @@
+{
+  "type": "LogicBlock",
+  "name": "Copper-Lead Processor",
+  "description": "A basic logic processor. Slower than a micro processor, but enough to control drones.",
+  "category": "logic",
+  "requirements": ["copper/140", "lead/70"],
+  "size": 1,
+  "instructionsPerTick": 1,
+  "range": 64,
+  "researchCostMultiplier": 0.25,
+  "research": "router"
+}

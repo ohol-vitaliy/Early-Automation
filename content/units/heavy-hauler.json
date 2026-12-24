@@ -1,0 +1,32 @@
+{
+  "type": "flying",
+  "name": "Heavy Hauler",
+  "description": "An unarmed, heavily built cargo drone with an extended cargo pod. Cannot mine. Faster and with greater cargo capacity than any other unit, designed for processor-driven logistics. Constructs buildings like a core unit and repairs nearby blocks and units with a repair beam.",
+  "flying": true,
+  "health": 800,
+  "armor": 5,
+  "speed": 8,
+  "accel": 0.1,
+  "drag": 0.05,
+  "hitSize": 15,
+  "itemCapacity": 300,
+  "engineOffset": 10,
+  "engineSize": 3,
+  "buildSpeed": 1.5,
+  "weapons": [
+    {
+      "type": "RepairBeamWeapon",
+      "x": 0,
+      "y": 8.5,
+      "mirror": false,
+      "shootY": 0,
+      "beamWidth": 0.7,
+      "repairSpeed": 3.3,
+      "fractionRepairSpeed": 0.06,
+      "targetBuildings": true,
+      "targetUnits": true,
+      "bullet": {"maxRange": 60}
+    }
+  ],
+  "research": "hauler"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "PowerGenerator",
+  "name": "Kinetic Plate",
+  "description": "A compact Kinetic Generator that gives 1.5 power units per point of damage. Idle turrets fire at it, and it goes dormant while enemies are within 30 tiles.",
+  "category": "power",
+  "requirements": ["copper/25", "lead/15"],
+  "size": 1,
+  "health": 150000,
+  "solid": false,
+  "solidifes": true,
+  "update": true,
+  "powerProduction": 0.025,
+  "drawer": {"type": "DrawMulti", "drawers": [{"type": "DrawDefault"}, {"type": "DrawGlowRegion", "color": "ffffff", "alpha": 0.9, "glowIntensity": 0.3}]},
+  "researchCostMultiplier": 0.45,
+  "research": "duo"
+}

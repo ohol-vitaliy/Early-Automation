@@ -1,0 +1,16 @@
+{
+  "type": "GenericCrafter",
+  "name": "Scrap Refinery",
+  "description": "Smelts scrap and coal into titanium. Slow and costly, but works on sectors without titanium ore.",
+  "category": "crafting",
+  "requirements": ["copper/150", "lead/100", "graphite/50"],
+  "size": 2,
+  "craftTime": 300,
+  "itemCapacity": 20,
+  "outputItem": "titanium/1",
+  "consumes": {"items": {"items": ["scrap/10", "coal/2"]}, "power": 1},
+  "craftEffect": "smeltsmoke",
+  "drawer": {"type": "DrawMulti", "drawers": [{"type": "DrawDefault"}, {"type": "DrawGlowRegion", "color": "ffffff", "alpha": 0.9, "glowIntensity": 0.3}]},
+  "researchCostMultiplier": 0.6,
+  "research": "scrap-separator"
+}

@@ -1,0 +1,22 @@
+{
+  "type": "flying",
+  "name": "Miner",
+  "description": "An unarmed aerial mining drone. Extracts copper, lead, scrap, sand and coal.",
+  "flying": true,
+  "health": 220,
+  "armor": 1,
+  "speed": 2.2,
+  "accel": 0.1,
+  "drag": 0.05,
+  "hitSize": 9,
+  "itemCapacity": 30,
+  "mineTier": 2,
+  "mineSpeed": 1.5,
+  "mineItems": ["copper", "lead", "scrap", "sand", "coal"],
+  "defaultCommand": "mine",
+  "engineOffset": 8.5,
+  "mineBeamOffset": -1.25,
+  "engineSize": 1.8,
+  "researchCostMultiplier": 20,
+  "research": "drone-factory"
+}

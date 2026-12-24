@@ -1,0 +1,21 @@
+{
+  "type": "flying",
+  "name": "Heavy Miner",
+  "description": "An unarmed, armored aerial mining drone. Extracts every ore available to the miner, as well as titanium and thorium.",
+  "flying": true,
+  "health": 600,
+  "armor": 4,
+  "speed": 2.5,
+  "accel": 0.1,
+  "drag": 0.05,
+  "hitSize": 14,
+  "itemCapacity": 80,
+  "mineTier": 4,
+  "mineSpeed": 4,
+  "mineItems": ["copper", "lead", "scrap", "sand", "coal", "titanium", "thorium"],
+  "defaultCommand": "mine",
+  "engineOffset": 11,
+  "mineBeamOffset": -2.75,
+  "engineSize": 2.4,
+  "research": "miner"
+}

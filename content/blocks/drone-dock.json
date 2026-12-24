@@ -1,0 +1,14 @@
+{
+  "type": "Block",
+  "name": "Drone Dock",
+  "description": "A landing pad that raises the unit limit of every unit type, combat units included, by 2. Each extra dock adds 2 more.",
+  "category": "units",
+  "requirements": ["copper/500", "lead/400", "graphite/200"],
+  "size": 2,
+  "health": 600,
+  "solid": true,
+  "destructible": true,
+  "unitCapModifier": 2,
+  "researchCostMultiplier": 0.3,
+  "research": "drone-factory"
+}

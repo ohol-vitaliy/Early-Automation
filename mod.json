@@ -1,0 +1,8 @@
+{
+  "name": "early-automation",
+  "displayName": "Early Automation",
+  "author": "Vitalii-Ohol",
+  "description": "Drones, low-cost logic, storage, scrap processing and power for early Serpulo, built mostly from copper, lead and scrap. Fills the gap before titanium.",
+  "version": "1.0.0",
+  "minGameVersion": "160"
+}

@@ -1,0 +1,33 @@
+{
+  "type": "ConsumeGenerator",
+  "name": "Adaptive Power Source",
+  "description": "Burns almost any item for power: the rarer the item, the more power it gives. Handy for using up surplus items, but wasteful with valuable ones.",
+  "category": "power",
+  "requirements": ["copper/30", "lead/20"],
+  "size": 1,
+  "powerProduction": 0.1,
+  "itemDuration": 120,
+  "consumes": {
+    "itemList": {
+      "itemMultipliers": {
+        "sand": 0.5,
+        "scrap": 1,
+        "copper": 2,
+        "lead": 2,
+        "coal": 3,
+        "graphite": 3,
+        "metaglass": 3,
+        "spore-pod": 4,
+        "titanium": 4,
+        "silicon": 4,
+        "pyratite": 8,
+        "plastanium": 10,
+        "thorium": 15,
+        "blast-compound": 15,
+        "phase-fabric": 20,
+        "surge-alloy": 25
+      }
+    }
+  },
+  "research": "mechanical-drill"
+}

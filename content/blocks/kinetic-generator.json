@@ -1,0 +1,16 @@
+{
+  "type": "PowerGenerator",
+  "name": "Kinetic Generator",
+  "description": "Converts the damage it takes into power, 3 power units per point of damage, and repairs itself instantly. Idle turrets nearby fire at it on their own. Goes dormant while enemies are within 30 tiles: it cannot be targeted, and turrets return to defense.",
+  "category": "power",
+  "requirements": ["copper/80", "lead/50"],
+  "size": 2,
+  "health": 600000,
+  "solid": false,
+  "solidifes": true,
+  "update": true,
+  "powerProduction": 0.05,
+  "drawer": {"type": "DrawMulti", "drawers": [{"type": "DrawDefault"}, {"type": "DrawGlowRegion", "color": "ffffff", "alpha": 0.9, "glowIntensity": 0.3}]},
+  "researchCostMultiplier": 0.45,
+  "research": "duo"
+}

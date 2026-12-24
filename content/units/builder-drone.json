@@ -1,0 +1,18 @@
+{
+  "type": "flying",
+  "name": "Builder Drone",
+  "description": "A light, unarmed construction drone. Automatically rebuilds destroyed blocks using resources from the core, and assists nearby units with construction. Builds at a slow pace.",
+  "flying": true,
+  "health": 200,
+  "armor": 1,
+  "speed": 2.2,
+  "accel": 0.1,
+  "drag": 0.05,
+  "hitSize": 9,
+  "buildSpeed": 0.3,
+  "defaultCommand": "rebuild",
+  "engineOffset": 5,
+  "engineSize": 1.8,
+  "researchCostMultiplier": 20,
+  "research": "drone-factory"
+}

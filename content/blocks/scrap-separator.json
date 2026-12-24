@@ -1,0 +1,14 @@
+{
+  "type": "Separator",
+  "name": "Scrap Separator",
+  "description": "Separates scrap into copper, lead and graphite. A simpler, less efficient alternative to the separator.",
+  "category": "crafting",
+  "requirements": ["copper/60", "lead/40"],
+  "size": 2,
+  "hasLiquids": false,
+  "craftTime": 60,
+  "results": ["copper/5", "lead/3", "graphite/2"],
+  "consumes": {"items": {"items": ["scrap/5"]}},
+  "researchCostMultiplier": 0.6,
+  "research": "mechanical-drill"
+}

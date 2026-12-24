@@ -1,0 +1,12 @@
+{
+  "type": "LogicBlock",
+  "name": "Scrap Processor",
+  "description": "A rudimentary logic processor. Slow, but sufficient for unit control.",
+  "category": "logic",
+  "requirements": ["copper/140", "scrap/160"],
+  "size": 1,
+  "instructionsPerTick": 1,
+  "range": 64,
+  "researchCostMultiplier": 0.25,
+  "research": "router"
+}

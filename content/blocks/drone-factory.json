@@ -1,0 +1,17 @@
+{
+  "type": "UnitFactory",
+  "name": "Drone Factory",
+  "description": "Produces utility drones for hauling, mining and construction.",
+  "category": "units",
+  "requirements": ["copper/200", "lead/150"],
+  "size": 3,
+  "plans": [
+    {"unit": "hauler", "time": 1200, "requirements": ["copper/30", "lead/30"]},
+    {"unit": "heavy-hauler", "time": 3600, "requirements": ["silicon/150", "titanium/120", "plastanium/80", "phase-fabric/30"]},
+    {"unit": "miner", "time": 1500, "requirements": ["copper/40", "lead/20"]},
+    {"unit": "heavy-miner", "time": 3600, "requirements": ["silicon/120", "titanium/100", "plastanium/50", "graphite/80"]},
+    {"unit": "builder-drone", "time": 1800, "requirements": ["copper/50", "lead/40"]}
+  ],
+  "researchCostMultiplier": 0.2,
+  "research": "router"
+}

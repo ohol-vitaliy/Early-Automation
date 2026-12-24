@@ -1,0 +1,11 @@
+{
+  "type": "Unloader",
+  "name": "Basic Unloader",
+  "description": "Unloads items from adjacent containers, cores and crafters. Slower than the standard unloader.",
+  "category": "distribution",
+  "requirements": ["copper/40", "lead/30"],
+  "size": 1,
+  "speed": 20,
+  "researchCostMultiplier": 0.8,
+  "research": "small-container"
+}
